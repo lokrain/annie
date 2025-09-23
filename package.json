@@ -1,7 +1,26 @@
 {
-  "name": "maphack",
+  "name": "annie",
   "version": "0.1.0",
-  "private": true,
+  "description": "Annie",
+  "author": "lokrain",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/lokrain/annie.git"
+  },
+  "homepage": "https://github.com/lokrain/annie",
+  "bugs": {
+    "url": "https://github.com/lokrain/annie/issues"
+  },
+  "keywords": [
+    "nextjs",
+    "react",
+    "typescript",
+    "tailwindcss",
+    "frontend",
+    "web-app"
+  ],
+  "private": false,
   "scripts": {
     "dev": "next dev --turbopack",
     "build": "next build --turbopack",
